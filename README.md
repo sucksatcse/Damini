@@ -1,7 +1,8 @@
 # Explainable AI-Based Electricity Theft Detection System
 
 > **Status:** `IMPLEMENTED` (ML/XAI research notebook) | `PROPOSED` (Web application & API)  
-> **Target Audience:** Household electricity consumers in Bangladesh
+> **Target Audience:** Household electricity consumers in Bangladesh  
+> **Live Demo:** [damini-web.vercel.app](https://damini-web.vercel.app/)
 
 ---
 
